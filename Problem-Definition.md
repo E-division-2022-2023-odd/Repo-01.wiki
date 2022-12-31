@@ -28,4 +28,4 @@
 
 OBJECTIVE :
 Problem Defination:
-     Design a sanitizer dispensing machine whichis portable and with semiautomatic features the shape of the machine should be rectangle and should look aesthtically [pleasing.](http://pleasing.it/) It should be user friendly where all non engineers can use it too         
+     Design a sanitizer dispensing machine whichis portable and with semiautomatic features the shape of the machine should be rectangle and should look aesthtically plesent It should be user friendly where all non engineers can use it too         
