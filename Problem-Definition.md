@@ -26,3 +26,4 @@
 21 | can it detect  leakage ? | No |   | yes |  
 22 | does it have light sensor | yes |   |   | yes
 
+PROBLEM DEFINATION 
