@@ -27,5 +27,47 @@
 22 | does it have light sensor | yes |   |   | yes
 
 OBJECTIVE :
+
+*portable
+--
+*semiautomatic
+*rectangle shape and any colour
+*Foam sheet
+*user friendly
+*used by public
+
 Problem Defination:
-     Design a sanitizer dispensing machine whichis portable and with semiautomatic features the shape of the machine should be rectangle and should look aesthtically plesent It should be user friendly where all non engineers can use it too         
+     Design a sanitizer dispensing machine whichis portable and with semiautomatic features the shape of the machine should be rectangle and should look aesthtically plesent It should be user friendly where all non engineers can use it too.
+
+CONSTRAINTS:
+
+*Need the product within 30 days
+--
+*Weight below 500gm
+*size " 3 x 2 x 3 "
+*sensing range within 3 sec
+*maximum capicaty of sanitzer 1 liter
+*Price limit within 5000rs
+
+PROBLEM DEFINATION |   |   |   |   |   |   |   |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Design a sanitizer dispenser which is portable and with semiautomatic features,the shape of the machine should be rectangle and should look aesthetically pleasing It should be user friendly where all non engineers can use |   |   |   |   |   |   |   |   |   |   |   |  
+we need the product to deliver within 30 days and the weight should be less than 500 grams and the size should be "3x2x3". The sensing range should be within 3 seconds and the maximum capacity of the sanitizer should be 1 liter .the price limit must be below 5000rs |   |   |   |   |   |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |   |   |   |   |   |  
+
+
+FUNCTIONS |   |   |   |   |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+*Indicates after dispensing |   |   |   |   |   |   |   |   |  
+*switches on and off automatically |   |   |   |   |   |   |   |   |  
+*Leakage proof |   |   |   |   |   |   |   |   |  
+*the sanitizer is dispensed in the form of drops |   |   |   |   |   |   |   |   |  
+* It detects nearby objects |   |   |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |   |   |  
+
+PROBLEM DEFINITION |   |   |   |   |   |   |   |   |  
+Design a sanitizer dispenser which is portable and with semiautomatic features,the shape of the machine should be rectangle and should look aesthetically pleasing It should be user friendly where all non engineers can use |   |   |   |   |   |   |   |   |  
+we need the product to deliver within 30 days and the weight should be less than 500 grams and the size should be "3x2x3". The sensing range should be within 3 seconds and the maximum capacity of the sanitizer should be 1 liter .the price limit must be below 5000rs |   |   |   |   |   |   |   |   |  
+Machine should indicate after dispensing .It should switch on and off automatically It should be leakage proof . The sanitizer is dispensed in the form of  drops and detects nearby objects. |   |   |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |   |   |  
+
